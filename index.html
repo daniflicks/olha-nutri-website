@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olga Yurieva — Certified Nutritionist | nutri.sk</title>
+  <meta name="description" content="Personalized nutrition consultations, meal plans, and workshops. Certified in 30+ nutrition disciplines. Online & in-person sessions available worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">nutri<span>.sk</span></a>
+
+      <div class="lang-switcher">
+        <button class="lang-current" aria-label="Change language">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-code">EN</span>
+          <svg class="lang-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <div class="lang-dropdown">
+          <button class="lang-option active" data-lang="en">
+            <span class="lang-flag">🇬🇧</span> English
+          </button>
+          <button class="lang-option" data-lang="sk">
+            <span class="lang-flag">🇸🇰</span> Slovenčina
+          </button>
+          <button class="lang-option" data-lang="ru">
+            <span class="lang-flag">🇷🇺</span> Русский
+          </button>
+        </div>
+      </div>
+
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+        <li><a href="#approach" data-i18n="nav_approach">My Approach</a></li>
+        <li><a href="#testimonials" data-i18n="nav_results">Results</a></li>
+        <li><a href="#book" class="nav-cta" data-i18n="nav_book">Book a Call</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag" data-i18n="hero_tag">Certified Nutritionist — Online & In-Person</p>
+      <h1 data-i18n="hero_h1">Eat well.<br>Feel&nbsp;amazing.<br>No diets.</h1>
+      <p class="hero-sub" data-i18n="hero_sub">Personalized nutrition guidance rooted in science, shaped around your life. Not a meal plan you'll quit in two weeks — a way of eating you'll actually enjoy.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary" data-i18n="hero_cta">Book a Free Discovery Call</a>
+        <a href="#services" class="btn btn-ghost" data-i18n="hero_cta2">See How I Can Help</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero-portrait.jpg" alt="Olga Yurieva, certified nutritionist, smiling with flowers" loading="eager">
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <span class="trust-number">110+</span>
+        <span class="trust-label" data-i18n="trust_hours">Hours of Training</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-number">30+</span>
+        <span class="trust-label" data-i18n="trust_disciplines">Nutrition Disciplines</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-number">ISO</span>
+        <span class="trust-label" data-i18n="trust_iso">Certified Program</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-number">Online</span>
+        <span class="trust-label" data-i18n="trust_online">Available Worldwide</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="about-image">
+      <img src="images/about-outdoor.jpg" alt="Olga outdoors in a park" loading="lazy">
+    </div>
+    <div class="about-content">
+      <p class="section-tag" data-i18n="about_tag">About Olga</p>
+      <h2 data-i18n="about_h2">I believe food should work <em>for</em> you, not against you.</h2>
+      <p data-i18n="about_p1">I'm Olga Yurieva — a certified nutritionist based in Slovakia with over 110 hours of comprehensive training across 30+ nutrition specializations, from clinical dietetics and sports nutrition to nutritional psychology and therapeutic diets.</p>
+      <p data-i18n="about_p2">I work with busy people who are tired of conflicting advice and want a clear, personalized path to feeling better — whether that's more energy, better digestion, healthier kids' meals, or managing a specific condition.</p>
+      <p data-i18n="about_p3">I don't believe in restrictive diets. I believe in understanding <em>your</em> body, <em>your</em> lifestyle, and building habits that actually stick.</p>
+      <div class="credential-pills">
+        <span class="pill" data-i18n="pill_dietetics">Dietetics</span>
+        <span class="pill" data-i18n="pill_sports">Sports Nutrition</span>
+        <span class="pill" data-i18n="pill_psychology">Nutritional Psychology</span>
+        <span class="pill" data-i18n="pill_kids">Kids Nutrition</span>
+        <span class="pill" data-i18n="pill_therapeutic">Therapeutic Diets</span>
+        <span class="pill" data-i18n="pill_hormones">Hormones & Nutrition</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="section-header">
+      <p class="section-tag" data-i18n="services_tag">Services</p>
+      <h2 data-i18n="services_h2">How I can help you</h2>
+      <p class="section-sub" data-i18n="services_sub">Every journey starts with understanding where you are. Pick what fits — or book a free call and I'll guide you.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0"/></svg>
+        </div>
+        <h3 data-i18n="svc1_h3">1-on-1 Consultation</h3>
+        <p data-i18n="svc1_p">A deep dive into your current eating habits, health goals, and lifestyle. You'll walk away with a personalized action plan — not a generic PDF.</p>
+        <ul class="service-details">
+          <li data-i18n="svc1_li1">60-minute video call (Zoom / Google Meet)</li>
+          <li data-i18n="svc1_li2">Full nutritional assessment</li>
+          <li data-i18n="svc1_li3">Personalized recommendations</li>
+          <li data-i18n="svc1_li4">Follow-up summary via email</li>
+        </ul>
+        <a href="#book" class="btn btn-primary" data-i18n="svc1_btn">Book Consultation</a>
+      </div>
+
+      <div class="service-card featured">
+        <div class="service-badge" data-i18n="svc2_badge">Most Popular</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg>
+        </div>
+        <h3 data-i18n="svc2_h3">Custom Meal Plan</h3>
+        <p data-i18n="svc2_p">A fully personalized weekly meal plan designed around your preferences, schedule, and health goals. Real food you'll actually want to eat.</p>
+        <ul class="service-details">
+          <li data-i18n="svc2_li1">Initial consultation included</li>
+          <li data-i18n="svc2_li2">7-day structured meal plan</li>
+          <li data-i18n="svc2_li3">Recipes + shopping list</li>
+          <li data-i18n="svc2_li4">Macro & micronutrient breakdown</li>
+          <li data-i18n="svc2_li5">One revision round included</li>
+        </ul>
+        <a href="#book" class="btn btn-primary" data-i18n="svc2_btn">Get Your Plan</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a23.54 23.54 0 0 0-2.688 5.59A23.5 23.5 0 0 0 12 22.5a23.5 23.5 0 0 0 8.431-3.763 23.54 23.54 0 0 0-2.688-5.59m-15.482 0A47.7 47.7 0 0 1 12 7.652a47.7 47.7 0 0 1 7.74 2.495"/></svg>
+        </div>
+        <h3 data-i18n="svc3_h3">Specialized Program</h3>
+        <p data-i18n="svc3_p">Targeted nutrition support for specific needs — whether it's a health condition, life stage, or performance goal.</p>
+        <ul class="service-details">
+          <li data-i18n="svc3_li1">Kids & family nutrition</li>
+          <li data-i18n="svc3_li2">Pregnancy & postpartum</li>
+          <li data-i18n="svc3_li3">Diabetes & insulin management</li>
+          <li data-i18n="svc3_li4">Digestive health</li>
+          <li data-i18n="svc3_li5">Sports & fitness nutrition</li>
+          <li data-i18n="svc3_li6">Anti-aging & longevity</li>
+        </ul>
+        <a href="#book" class="btn btn-primary" data-i18n="svc3_btn">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH / IMPACT -->
+  <section id="approach" class="approach">
+    <div class="section-header">
+      <p class="section-tag" data-i18n="approach_tag">My Approach</p>
+      <h2 data-i18n="approach_h2">Nutrition that meets people where they are</h2>
+    </div>
+
+    <div class="approach-grid">
+      <div class="approach-card">
+        <img src="images/workshop-elderly.jpg" alt="Olga leading a nutrition workshop with elderly residents" loading="lazy">
+        <div class="approach-card-content">
+          <h3 data-i18n="approach_workshop_h3">Community Workshops</h3>
+          <p data-i18n="approach_workshop_p">I lead hands-on nutrition workshops at care facilities, helping elderly residents rediscover the joy of healthy eating. Because good nutrition has no age limit.</p>
+        </div>
+      </div>
+      <div class="approach-card">
+        <img src="images/with-kids.jpg" alt="Olga working with children" loading="lazy">
+        <div class="approach-card-content">
+          <h3 data-i18n="approach_kids_h3">Kids & Families</h3>
+          <p data-i18n="approach_kids_p">I help parents build healthy eating habits for their children — no battles at the dinner table, no guilt. Just practical, kid-friendly nutrition that works for real families.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="approach-lifestyle">
+      <img src="images/fitness-bike.jpg" alt="Olga at the gym on a spin bike" loading="lazy">
+      <div class="approach-lifestyle-content">
+        <h3 data-i18n="approach_lifestyle_h3">I practice what I teach.</h3>
+        <p data-i18n="approach_lifestyle_p">Nutrition isn't just my profession — it's how I live. I believe your nutritionist should be someone who walks the walk, not just reads from a textbook.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials">
+    <div class="section-header">
+      <p class="section-tag" data-i18n="test_tag">Client Stories</p>
+      <h2 data-i18n="test_h2">Real people, real results</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p data-i18n="test1_p">"I came to Olga exhausted and bloated all the time. Within 3 weeks of following her plan, my energy was back and the bloating was gone. No crazy restrictions — just smarter choices."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <strong>Mária K.</strong>
+            <span data-i18n="test1_role">Weight Management Client</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p data-i18n="test2_p">"My son is the pickiest eater alive. Olga gave us practical strategies that actually worked — he's eating vegetables now without a fight. I still can't believe it."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">J</div>
+          <div>
+            <strong>Jana R.</strong>
+            <span data-i18n="test2_role">Kids Nutrition Program</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p data-i18n="test3_p">"As a runner, I needed someone who understood sports nutrition but also real life. Olga's plan fueled my training without making me feel like I was on a diet. PR'd my half marathon."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">T</div>
+          <div>
+            <strong>Tomáš D.</strong>
+            <span data-i18n="test3_role">Sports Nutrition Client</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="section-header">
+      <p class="section-tag" data-i18n="steps_tag">Getting Started</p>
+      <h2 data-i18n="steps_h2">Three simple steps</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3 data-i18n="step1_h3">Book a Free Call</h3>
+        <p data-i18n="step1_p">A quick 15-minute discovery call. Tell me what's going on, I'll tell you how I can help. No pressure, no commitment.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3 data-i18n="step2_h3">Get Your Plan</h3>
+        <p data-i18n="step2_p">After our deep-dive consultation, you'll receive a fully personalized nutrition plan tailored to your goals and lifestyle.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3 data-i18n="step3_h3">See Results</h3>
+        <p data-i18n="step3_p">Follow the plan, check in with me as needed, and watch how different you feel when food finally works for you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING CTA -->
+  <section id="book" class="booking">
+    <div class="booking-content">
+      <p class="section-tag" data-i18n="book_tag">Ready?</p>
+      <h2 data-i18n="book_h2">Let's find out what's right for you.</h2>
+      <p data-i18n="book_p">Book a free 15-minute discovery call. We'll talk about your goals, and I'll honestly tell you if I'm the right fit. No sales pitch — just a conversation.</p>
+      <div class="booking-actions">
+        <a href="#" class="btn btn-primary btn-large" id="cal-booking" data-i18n="book_cta">Book Free Discovery Call</a>
+        <a href="https://wa.me/421XXXXXXXXX" class="btn btn-whatsapp btn-large" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .611.611l4.458-1.495A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.317 0-4.46-.768-6.186-2.065l-.432-.34-3.15 1.055 1.055-3.15-.34-.432A9.72 9.72 0 0 1 2.25 12 9.75 9.75 0 0 1 12 2.25 9.75 9.75 0 0 1 21.75 12 9.75 9.75 0 0 1 12 21.75z"/></svg>
+          <span data-i18n="book_whatsapp">Message on WhatsApp</span>
+        </a>
+      </div>
+      <p class="booking-note" data-i18n="book_note">Available in English, Slovak, and Russian. Sessions via Zoom or Google Meet.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">nutri<span>.sk</span></a>
+        <p data-i18n="footer_brand">Personalized nutrition guidance by Olga Yurieva. Certified nutritionist based in Slovakia, available worldwide.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_links_h">Quick Links</h4>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#book" data-i18n="nav_book">Book a Call</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_connect_h">Connect</h4>
+        <a href="https://wa.me/421XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:olga@nutri.sk">olga@nutri.sk</a>
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copy">&copy; 2026 Olga Yurieva. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================
+    // TRANSLATIONS
+    // ==========================================
+    const translations = {
+      en: {
+        nav_about: 'About',
+        nav_services: 'Services',
+        nav_approach: 'My Approach',
+        nav_results: 'Results',
+        nav_book: 'Book a Call',
+        hero_tag: 'Certified Nutritionist — Online & In-Person',
+        hero_h1: 'Eat well.<br>Feel&nbsp;amazing.<br>No diets.',
+        hero_sub: "Personalized nutrition guidance rooted in science, shaped around your life. Not a meal plan you'll quit in two weeks — a way of eating you'll actually enjoy.",
+        hero_cta: 'Book a Free Discovery Call',
+        hero_cta2: 'See How I Can Help',
+        trust_hours: 'Hours of Training',
+        trust_disciplines: 'Nutrition Disciplines',
+        trust_iso: 'Certified Program',
+        trust_online: 'Available Worldwide',
+        about_tag: 'About Olga',
+        about_h2: 'I believe food should work <em>for</em> you, not against you.',
+        about_p1: "I'm Olga Yurieva — a certified nutritionist based in Slovakia with over 110 hours of comprehensive training across 30+ nutrition specializations, from clinical dietetics and sports nutrition to nutritional psychology and therapeutic diets.",
+        about_p2: "I work with busy people who are tired of conflicting advice and want a clear, personalized path to feeling better — whether that's more energy, better digestion, healthier kids' meals, or managing a specific condition.",
+        about_p3: "I don't believe in restrictive diets. I believe in understanding <em>your</em> body, <em>your</em> lifestyle, and building habits that actually stick.",
+        pill_dietetics: 'Dietetics',
+        pill_sports: 'Sports Nutrition',
+        pill_psychology: 'Nutritional Psychology',
+        pill_kids: 'Kids Nutrition',
+        pill_therapeutic: 'Therapeutic Diets',
+        pill_hormones: 'Hormones & Nutrition',
+        services_tag: 'Services',
+        services_h2: 'How I can help you',
+        services_sub: "Every journey starts with understanding where you are. Pick what fits — or book a free call and I'll guide you.",
+        svc1_h3: '1-on-1 Consultation',
+        svc1_p: "A deep dive into your current eating habits, health goals, and lifestyle. You'll walk away with a personalized action plan — not a generic PDF.",
+        svc1_li1: '60-minute video call (Zoom / Google Meet)',
+        svc1_li2: 'Full nutritional assessment',
+        svc1_li3: 'Personalized recommendations',
+        svc1_li4: 'Follow-up summary via email',
+        svc1_btn: 'Book Consultation',
+        svc2_badge: 'Most Popular',
+        svc2_h3: 'Custom Meal Plan',
+        svc2_p: "A fully personalized weekly meal plan designed around your preferences, schedule, and health goals. Real food you'll actually want to eat.",
+        svc2_li1: 'Initial consultation included',
+        svc2_li2: '7-day structured meal plan',
+        svc2_li3: 'Recipes + shopping list',
+        svc2_li4: 'Macro & micronutrient breakdown',
+        svc2_li5: 'One revision round included',
+        svc2_btn: 'Get Your Plan',
+        svc3_h3: 'Specialized Program',
+        svc3_p: "Targeted nutrition support for specific needs — whether it's a health condition, life stage, or performance goal.",
+        svc3_li1: 'Kids & family nutrition',
+        svc3_li2: 'Pregnancy & postpartum',
+        svc3_li3: 'Diabetes & insulin management',
+        svc3_li4: 'Digestive health',
+        svc3_li5: 'Sports & fitness nutrition',
+        svc3_li6: 'Anti-aging & longevity',
+        svc3_btn: "Let's Talk",
+        approach_tag: 'My Approach',
+        approach_h2: 'Nutrition that meets people where they are',
+        approach_workshop_h3: 'Community Workshops',
+        approach_workshop_p: 'I lead hands-on nutrition workshops at care facilities, helping elderly residents rediscover the joy of healthy eating. Because good nutrition has no age limit.',
+        approach_kids_h3: 'Kids & Families',
+        approach_kids_p: "I help parents build healthy eating habits for their children — no battles at the dinner table, no guilt. Just practical, kid-friendly nutrition that works for real families.",
+        approach_lifestyle_h3: 'I practice what I teach.',
+        approach_lifestyle_p: "Nutrition isn't just my profession — it's how I live. I believe your nutritionist should be someone who walks the walk, not just reads from a textbook.",
+        test_tag: 'Client Stories',
+        test_h2: 'Real people, real results',
+        test1_p: '"I came to Olga exhausted and bloated all the time. Within 3 weeks of following her plan, my energy was back and the bloating was gone. No crazy restrictions — just smarter choices."',
+        test1_role: 'Weight Management Client',
+        test2_p: '"My son is the pickiest eater alive. Olga gave us practical strategies that actually worked — he\'s eating vegetables now without a fight. I still can\'t believe it."',
+        test2_role: 'Kids Nutrition Program',
+        test3_p: '"As a runner, I needed someone who understood sports nutrition but also real life. Olga\'s plan fueled my training without making me feel like I was on a diet. PR\'d my half marathon."',
+        test3_role: 'Sports Nutrition Client',
+        steps_tag: 'Getting Started',
+        steps_h2: 'Three simple steps',
+        step1_h3: 'Book a Free Call',
+        step1_p: "A quick 15-minute discovery call. Tell me what's going on, I'll tell you how I can help. No pressure, no commitment.",
+        step2_h3: 'Get Your Plan',
+        step2_p: 'After our deep-dive consultation, you\'ll receive a fully personalized nutrition plan tailored to your goals and lifestyle.',
+        step3_h3: 'See Results',
+        step3_p: 'Follow the plan, check in with me as needed, and watch how different you feel when food finally works for you.',
+        book_tag: 'Ready?',
+        book_h2: "Let's find out what's right for you.",
+        book_p: "Book a free 15-minute discovery call. We'll talk about your goals, and I'll honestly tell you if I'm the right fit. No sales pitch — just a conversation.",
+        book_cta: 'Book Free Discovery Call',
+        book_whatsapp: 'Message on WhatsApp',
+        book_note: 'Available in English, Slovak, and Russian. Sessions via Zoom or Google Meet.',
+        footer_brand: 'Personalized nutrition guidance by Olga Yurieva. Certified nutritionist based in Slovakia, available worldwide.',
+        footer_links_h: 'Quick Links',
+        footer_connect_h: 'Connect',
+        footer_copy: '&copy; 2026 Olga Yurieva. All rights reserved.',
+      },
+
+      sk: {
+        nav_about: 'O mne',
+        nav_services: 'Služby',
+        nav_approach: 'Môj prístup',
+        nav_results: 'Výsledky',
+        nav_book: 'Objednať sa',
+        hero_tag: 'Certifikovaná nutričná poradkyňa — Online & Osobne',
+        hero_h1: 'Jedzte dobre.<br>Cíťte sa&nbsp;skvele.<br>Žiadne diéty.',
+        hero_sub: 'Personalizované nutričné poradenstvo založené na vede, prispôsobené vášmu životu. Nie ďalší jedálniček, ktorý vzdáte za dva týždne — ale spôsob stravovania, ktorý vás bude baviť.',
+        hero_cta: 'Bezplatná úvodná konzultácia',
+        hero_cta2: 'Ako vám môžem pomôcť',
+        trust_hours: 'Hodín vzdelávania',
+        trust_disciplines: 'Nutričných disciplín',
+        trust_iso: 'Certifikovaný program',
+        trust_online: 'Dostupné celosvetovo',
+        about_tag: 'O Olge',
+        about_h2: 'Verím, že jedlo by malo pracovať <em>pre</em> vás, nie proti vám.',
+        about_p1: 'Som Olga Jurieva — certifikovaná nutričná poradkyňa žijúca na Slovensku s viac ako 110 hodinami komplexného vzdelávania v 30+ nutričných špecializáciách, od klinickej dietetiky a športovej výživy po nutričnú psychológiu a terapeutické diéty.',
+        about_p2: 'Pracujem s vyťaženými ľuďmi, ktorí sú unavení z protichodných rád a chcú jasnú, personalizovanú cestu k lepšiemu pocitu — či už ide o viac energie, lepšie trávenie, zdravšie jedlá pre deti alebo zvládanie konkrétneho zdravotného stavu.',
+        about_p3: 'Neverím na reštriktívne diéty. Verím v pochopenie <em>vášho</em> tela, <em>vášho</em> životného štýlu a budovanie návykov, ktoré naozaj vydržia.',
+        pill_dietetics: 'Dietetika',
+        pill_sports: 'Športová výživa',
+        pill_psychology: 'Nutričná psychológia',
+        pill_kids: 'Výživa detí',
+        pill_therapeutic: 'Terapeutické diéty',
+        pill_hormones: 'Hormóny a výživa',
+        services_tag: 'Služby',
+        services_h2: 'Ako vám môžem pomôcť',
+        services_sub: 'Každá cesta začína pochopením toho, kde sa nachádzate. Vyberte si, čo vám vyhovuje — alebo si rezervujte bezplatný hovor a poradím vám.',
+        svc1_h3: 'Individuálna konzultácia',
+        svc1_p: 'Hĺbkový pohľad na vaše súčasné stravovacie návyky, zdravotné ciele a životný štýl. Odídete s personalizovaným akčným plánom — nie s generickým PDF.',
+        svc1_li1: '60-minútový videohovor (Zoom / Google Meet)',
+        svc1_li2: 'Kompletné nutričné zhodnotenie',
+        svc1_li3: 'Personalizované odporúčania',
+        svc1_li4: 'Následné zhrnutie e-mailom',
+        svc1_btn: 'Objednať konzultáciu',
+        svc2_badge: 'Najpopulárnejšie',
+        svc2_h3: 'Jedálniček na mieru',
+        svc2_p: 'Plne personalizovaný týždenný jedálniček navrhnutý podľa vašich preferencií, harmonogramu a zdravotných cieľov. Skutočné jedlo, ktoré budete chcieť jesť.',
+        svc2_li1: 'Úvodná konzultácia zahrnutá',
+        svc2_li2: '7-dňový štruktúrovaný jedálniček',
+        svc2_li3: 'Recepty + nákupný zoznam',
+        svc2_li4: 'Rozpis makro a mikroživín',
+        svc2_li5: 'Jedna revízia zahrnutá',
+        svc2_btn: 'Získať jedálniček',
+        svc3_h3: 'Špecializovaný program',
+        svc3_p: 'Cielená nutričná podpora pre konkrétne potreby — či už ide o zdravotný stav, životnú etapu alebo výkonnostný cieľ.',
+        svc3_li1: 'Výživa detí a rodiny',
+        svc3_li2: 'Tehotenstvo a popôrodné obdobie',
+        svc3_li3: 'Diabetes a manažment inzulínu',
+        svc3_li4: 'Zdravie trávenia',
+        svc3_li5: 'Športová a fitness výživa',
+        svc3_li6: 'Anti-aging a dlhovekosť',
+        svc3_btn: 'Porozprávajme sa',
+        approach_tag: 'Môj prístup',
+        approach_h2: 'Výživa, ktorá stretáva ľudí tam, kde sú',
+        approach_workshop_h3: 'Komunitné workshopy',
+        approach_workshop_p: 'Vediem praktické nutričné workshopy v zariadeniach starostlivosti, pomáham starším obyvateľom znovu objaviť radosť zo zdravého stravovania. Pretože dobrá výživa nemá vekovú hranicu.',
+        approach_kids_h3: 'Deti a rodiny',
+        approach_kids_p: 'Pomáham rodičom budovať zdravé stravovacie návyky pre ich deti — žiadne boje pri stole, žiadne výčitky. Len praktická, deťom priateľská výživa, ktorá funguje pre skutočné rodiny.',
+        approach_lifestyle_h3: 'Žijem tým, čo učím.',
+        approach_lifestyle_p: 'Výživa nie je len moja profesia — je to spôsob, akým žijem. Verím, že váš nutričný poradca by mal byť niekto, kto ide príkladom, nielen číta z učebnice.',
+        test_tag: 'Príbehy klientov',
+        test_h2: 'Skutoční ľudia, skutočné výsledky',
+        test1_p: '„Prišla som k Olge vyčerpaná a nafúknutá. Do 3 týždňov od dodržiavania jej plánu sa mi vrátila energia a nadúvanie zmizlo. Žiadne šialené obmedzenia — len múdrejšie rozhodnutia."',
+        test1_role: 'Klientka — manažment hmotnosti',
+        test2_p: '„Môj syn je najvyberavejší jedák na svete. Olga nám dala praktické stratégie, ktoré naozaj fungovali — teraz jedáva zeleninu bez boja. Stále tomu nemôžem uveriť."',
+        test2_role: 'Program výživy detí',
+        test3_p: '„Ako bežec som potreboval niekoho, kto rozumie športovej výžive, ale aj reálnemu životu. Olgin plán podporil môj tréning bez pocitu, že som na diéte. Dal som osobák na polmaratóne."',
+        test3_role: 'Klient — športová výživa',
+        steps_tag: 'Ako začať',
+        steps_h2: 'Tri jednoduché kroky',
+        step1_h3: 'Bezplatný hovor',
+        step1_p: 'Rýchly 15-minútový úvodný hovor. Povedzte mi, čo riešite, a ja vám poviem, ako môžem pomôcť. Bez tlaku, bez záväzkov.',
+        step2_h3: 'Získajte plán',
+        step2_p: 'Po našej hĺbkovej konzultácii dostanete plne personalizovaný nutričný plán prispôsobený vašim cieľom a životnému štýlu.',
+        step3_h3: 'Viditeľné výsledky',
+        step3_p: 'Dodržujte plán, ozývajte sa podľa potreby a sledujte, aký rozdiel pocítite, keď jedlo konečne pracuje pre vás.',
+        book_tag: 'Pripravení?',
+        book_h2: 'Poďme zistiť, čo je pre vás to pravé.',
+        book_p: 'Rezervujte si bezplatný 15-minútový úvodný hovor. Porozprávame sa o vašich cieľoch a úprimne vám poviem, či som pre vás tá správna voľba. Žiadny predajný tlak — len rozhovor.',
+        book_cta: 'Bezplatná úvodná konzultácia',
+        book_whatsapp: 'Napísať na WhatsApp',
+        book_note: 'Dostupné v angličtine, slovenčine a ruštine. Sedenia cez Zoom alebo Google Meet.',
+        footer_brand: 'Personalizované nutričné poradenstvo od Olgy Jurievej. Certifikovaná nutričná poradkyňa na Slovensku, dostupná celosvetovo.',
+        footer_links_h: 'Rýchle odkazy',
+        footer_connect_h: 'Kontakt',
+        footer_copy: '&copy; 2026 Olga Jurieva. Všetky práva vyhradené.',
+      },
+
+      ru: {
+        nav_about: 'Обо мне',
+        nav_services: 'Услуги',
+        nav_approach: 'Мой подход',
+        nav_results: 'Результаты',
+        nav_book: 'Записаться',
+        hero_tag: 'Сертифицированный нутрициолог — Онлайн и Лично',
+        hero_h1: 'Ешьте вкусно.<br>Чувствуйте&nbsp;себя прекрасно.<br>Без диет.',
+        hero_sub: 'Персонализированное питание, основанное на науке и адаптированное под вашу жизнь. Не очередной план, который вы бросите через две недели — а способ питания, который вам понравится.',
+        hero_cta: 'Бесплатная вводная консультация',
+        hero_cta2: 'Как я могу помочь',
+        trust_hours: 'Часов обучения',
+        trust_disciplines: 'Направлений питания',
+        trust_iso: 'Сертифицированная программа',
+        trust_online: 'Доступно по всему миру',
+        about_tag: 'Об Ольге',
+        about_h2: 'Я верю, что еда должна работать <em>на</em> вас, а не против вас.',
+        about_p1: 'Я Ольга Юрьева — сертифицированный нутрициолог, живущий в Словакии, с более чем 110 часами комплексного обучения по 30+ специализациям в области питания: от клинической диетологии и спортивного питания до психологии питания и терапевтических диет.',
+        about_p2: 'Я работаю с занятыми людьми, которые устали от противоречивых советов и хотят понятный, персонализированный путь к лучшему самочувствию — будь то больше энергии, лучшее пищеварение, здоровое питание для детей или управление конкретным состоянием здоровья.',
+        about_p3: 'Я не верю в ограничительные диеты. Я верю в понимание <em>вашего</em> тела, <em>вашего</em> образа жизни и формирование привычек, которые действительно приживаются.',
+        pill_dietetics: 'Диетология',
+        pill_sports: 'Спортивное питание',
+        pill_psychology: 'Психология питания',
+        pill_kids: 'Детское питание',
+        pill_therapeutic: 'Терапевтические диеты',
+        pill_hormones: 'Гормоны и питание',
+        services_tag: 'Услуги',
+        services_h2: 'Как я могу вам помочь',
+        services_sub: 'Каждый путь начинается с понимания, где вы сейчас. Выберите подходящий вариант — или запишитесь на бесплатный звонок, и я помогу определиться.',
+        svc1_h3: 'Индивидуальная консультация',
+        svc1_p: 'Глубокий анализ ваших текущих пищевых привычек, целей здоровья и образа жизни. Вы уйдёте с персональным планом действий — а не с шаблонным PDF.',
+        svc1_li1: '60-минутный видеозвонок (Zoom / Google Meet)',
+        svc1_li2: 'Полная нутритивная оценка',
+        svc1_li3: 'Персонализированные рекомендации',
+        svc1_li4: 'Итоговое письмо на email',
+        svc1_btn: 'Записаться на консультацию',
+        svc2_badge: 'Самое популярное',
+        svc2_h3: 'Индивидуальный план питания',
+        svc2_p: 'Полностью персонализированный недельный план питания, разработанный с учётом ваших предпочтений, расписания и целей здоровья. Настоящая еда, которую вы захотите есть.',
+        svc2_li1: 'Начальная консультация включена',
+        svc2_li2: '7-дневный структурированный план',
+        svc2_li3: 'Рецепты + список покупок',
+        svc2_li4: 'Расчёт макро- и микронутриентов',
+        svc2_li5: 'Одна ревизия включена',
+        svc2_btn: 'Получить план',
+        svc3_h3: 'Специализированная программа',
+        svc3_p: 'Целенаправленная нутритивная поддержка для конкретных потребностей — будь то состояние здоровья, жизненный этап или спортивная цель.',
+        svc3_li1: 'Питание детей и семьи',
+        svc3_li2: 'Беременность и послеродовый период',
+        svc3_li3: 'Диабет и контроль инсулина',
+        svc3_li4: 'Здоровье пищеварения',
+        svc3_li5: 'Спортивное и фитнес-питание',
+        svc3_li6: 'Антивозрастное питание и долголетие',
+        svc3_btn: 'Давайте поговорим',
+        approach_tag: 'Мой подход',
+        approach_h2: 'Питание, которое встречает людей там, где они есть',
+        approach_workshop_h3: 'Общественные мастер-классы',
+        approach_workshop_p: 'Я провожу практические мастер-классы по питанию в учреждениях по уходу, помогая пожилым людям заново открыть для себя радость здорового питания. Потому что хорошее питание не имеет возрастных границ.',
+        approach_kids_h3: 'Дети и семьи',
+        approach_kids_p: 'Я помогаю родителям формировать здоровые пищевые привычки у детей — без битв за столом, без чувства вины. Только практичное, детское питание, которое работает для реальных семей.',
+        approach_lifestyle_h3: 'Я практикую то, чему учу.',
+        approach_lifestyle_p: 'Питание — это не просто моя профессия, это мой образ жизни. Я верю, что ваш нутрициолог должен быть тем, кто подаёт пример, а не просто читает из учебника.',
+        test_tag: 'Истории клиентов',
+        test_h2: 'Реальные люди, реальные результаты',
+        test1_p: '«Я пришла к Ольге измученная и с постоянным вздутием. Через 3 недели следования её плану энергия вернулась, а вздутие исчезло. Никаких сумасшедших ограничений — просто более умные решения.»',
+        test1_role: 'Клиент — управление весом',
+        test2_p: '«Мой сын — самый привередливый едок на свете. Ольга дала нам практические стратегии, которые действительно сработали — теперь он ест овощи без борьбы. До сих пор не могу поверить.»',
+        test2_role: 'Программа детского питания',
+        test3_p: '«Как бегун, мне нужен был специалист, который разбирается в спортивном питании, но и в реальной жизни тоже. План Ольги поддержал мои тренировки без ощущения, что я на диете. Поставил личный рекорд на полумарафоне.»',
+        test3_role: 'Клиент — спортивное питание',
+        steps_tag: 'Начало работы',
+        steps_h2: 'Три простых шага',
+        step1_h3: 'Бесплатный звонок',
+        step1_p: 'Быстрый 15-минутный вводный звонок. Расскажите, что происходит, а я расскажу, чем могу помочь. Без давления, без обязательств.',
+        step2_h3: 'Получите план',
+        step2_p: 'После нашей детальной консультации вы получите полностью персонализированный план питания, адаптированный под ваши цели и образ жизни.',
+        step3_h3: 'Увидьте результат',
+        step3_p: 'Следуйте плану, обращайтесь по мере необходимости и наблюдайте, насколько по-другому вы себя чувствуете, когда еда наконец работает на вас.',
+        book_tag: 'Готовы?',
+        book_h2: 'Давайте найдём то, что подходит именно вам.',
+        book_p: 'Запишитесь на бесплатный 15-минутный вводный звонок. Мы поговорим о ваших целях, и я честно скажу, подхожу ли я вам. Никакого навязывания — просто разговор.',
+        book_cta: 'Бесплатная вводная консультация',
+        book_whatsapp: 'Написать в WhatsApp',
+        book_note: 'Доступно на английском, словацком и русском языках. Сессии через Zoom или Google Meet.',
+        footer_brand: 'Персонализированное консультирование по питанию от Ольги Юрьевой. Сертифицированный нутрициолог в Словакии, доступна по всему миру.',
+        footer_links_h: 'Быстрые ссылки',
+        footer_connect_h: 'Связаться',
+        footer_copy: '&copy; 2026 Ольга Юрьева. Все права защищены.',
+      }
+    };
+
+    const langFlags = { en: '🇬🇧', sk: '🇸🇰', ru: '🇷🇺' };
+    const langCodes = { en: 'EN', sk: 'SK', ru: 'RU' };
+
+    function setLanguage(lang) {
+      const t = translations[lang];
+      if (!t) return;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.innerHTML = t[key];
+      });
+
+      document.documentElement.lang = lang;
+
+      // Update switcher display
+      document.querySelector('.lang-current .lang-flag').textContent = langFlags[lang];
+      document.querySelector('.lang-current .lang-code').textContent = langCodes[lang];
+
+      // Update active state
+      document.querySelectorAll('.lang-option').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      // Close dropdown
+      document.querySelector('.lang-dropdown').classList.remove('open');
+
+      // Save preference
+      localStorage.setItem('nutri-lang', lang);
+    }
+
+    // ==========================================
+    // INIT
+    // ==========================================
+
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.classList.remove('open');
+      });
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('revealed');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.service-card, .approach-card, .approach-lifestyle, .testimonial-card, .step, .about-content, .about-image').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    // Sticky nav
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Language switcher
+    const langBtn = document.querySelector('.lang-current');
+    const langDropdown = document.querySelector('.lang-dropdown');
+
+    langBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      langDropdown.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.lang-option').forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    // Close dropdown on outside click
+    document.addEventListener('click', () => langDropdown.classList.remove('open'));
+
+    // Restore saved language (default: Slovak)
+    const savedLang = localStorage.getItem('nutri-lang') || 'sk';
+    setLanguage(savedLang);
+  </script>
+
+</body>
+</html>
