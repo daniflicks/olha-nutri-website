@@ -870,6 +870,28 @@ h2 em, p em {
   margin-bottom: 24px;
 }
 
+.booking-contact {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.booking-contact a {
+  color: var(--gold);
+  transition: color 0.2s ease;
+}
+
+.booking-contact a:hover {
+  color: var(--white);
+}
+
+.booking-contact span {
+  color: rgba(255, 255, 255, 0.35);
+}
+
 .booking-note {
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.5);

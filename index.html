@@ -10,12 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
   <!-- NAV -->
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#" class="nav-logo">nutri<span>.sk</span></a>
+      <a href="#top" class="nav-logo">nutri<span>.sk</span></a>
 
       <div class="lang-switcher">
         <button class="lang-current" aria-label="Change language">
@@ -44,7 +44,7 @@
         <li><a href="#services" data-i18n="nav_services">Services</a></li>
         <li><a href="#approach" data-i18n="nav_approach">My Approach</a></li>
         <li><a href="#testimonials" data-i18n="nav_results">Results</a></li>
-        <li><a href="#book" class="nav-cta" data-i18n="nav_book">Book a Call</a></li>
+        <li><a href="https://cal.eu/nutri.sk/15min" class="nav-cta cal-booking" target="_blank" rel="noopener" data-i18n="nav_book">Book a Call</a></li>
       </ul>
     </div>
   </nav>
@@ -56,7 +56,7 @@
       <h1 data-i18n="hero_h1">Eat well.<br>Feel&nbsp;amazing.<br>No diets.</h1>
       <p class="hero-sub" data-i18n="hero_sub">Personalized nutrition guidance rooted in science, shaped around your life. Not a meal plan you'll quit in two weeks — a way of eating you'll actually enjoy.</p>
       <div class="hero-actions">
-        <a href="#book" class="btn btn-primary" data-i18n="hero_cta">Book a Free Discovery Call</a>
+        <a href="https://cal.eu/nutri.sk/15min" class="btn btn-primary cal-booking" target="_blank" rel="noopener" data-i18n="hero_cta">Book a Free Discovery Call</a>
         <a href="#services" class="btn btn-ghost" data-i18n="hero_cta2">See How I Can Help</a>
       </div>
     </div>
@@ -130,7 +130,7 @@
           <li data-i18n="svc1_li3">Personalized recommendations</li>
           <li data-i18n="svc1_li4">Follow-up summary via email</li>
         </ul>
-        <a href="#book" class="btn btn-primary" data-i18n="svc1_btn">Book Consultation</a>
+        <a href="https://cal.eu/nutri.sk/15min" class="btn btn-primary cal-booking" target="_blank" rel="noopener" data-i18n="svc1_btn">Book Consultation</a>
       </div>
 
       <div class="service-card featured">
@@ -147,7 +147,7 @@
           <li data-i18n="svc2_li4">Macro & micronutrient breakdown</li>
           <li data-i18n="svc2_li5">One revision round included</li>
         </ul>
-        <a href="#book" class="btn btn-primary" data-i18n="svc2_btn">Get Your Plan</a>
+        <a href="https://cal.eu/nutri.sk/15min" class="btn btn-primary cal-booking" target="_blank" rel="noopener" data-i18n="svc2_btn">Get Your Plan</a>
       </div>
 
       <div class="service-card">
@@ -164,7 +164,7 @@
           <li data-i18n="svc3_li5">Sports & fitness nutrition</li>
           <li data-i18n="svc3_li6">Anti-aging & longevity</li>
         </ul>
-        <a href="#book" class="btn btn-primary" data-i18n="svc3_btn">Let's Talk</a>
+        <a href="https://cal.eu/nutri.sk/15min" class="btn btn-primary cal-booking" target="_blank" rel="noopener" data-i18n="svc3_btn">Let's Talk</a>
       </div>
     </div>
   </section>
@@ -280,11 +280,16 @@
       <h2 data-i18n="book_h2">Let's find out what's right for you.</h2>
       <p data-i18n="book_p">Book a free 15-minute discovery call. We'll talk about your goals, and I'll honestly tell you if I'm the right fit. No sales pitch — just a conversation.</p>
       <div class="booking-actions">
-        <a href="#" class="btn btn-primary btn-large" id="cal-booking" data-i18n="book_cta">Book Free Discovery Call</a>
-        <a href="https://wa.me/421XXXXXXXXX" class="btn btn-whatsapp btn-large" target="_blank" rel="noopener">
+        <a href="https://cal.eu/nutri.sk/15min" class="btn btn-primary btn-large cal-booking" target="_blank" rel="noopener" data-i18n="book_cta">Book Free Discovery Call</a>
+        <a href="https://wa.me/421949587123" class="btn btn-whatsapp btn-large" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .611.611l4.458-1.495A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.317 0-4.46-.768-6.186-2.065l-.432-.34-3.15 1.055 1.055-3.15-.34-.432A9.72 9.72 0 0 1 2.25 12 9.75 9.75 0 0 1 12 2.25 9.75 9.75 0 0 1 21.75 12 9.75 9.75 0 0 1 12 21.75z"/></svg>
           <span data-i18n="book_whatsapp">Message on WhatsApp</span>
         </a>
+      </div>
+      <div class="booking-contact">
+        <a href="mailto:info@nutri.sk">info@nutri.sk</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+421949587123">+421 949 587 123</a>
       </div>
       <p class="booking-note" data-i18n="book_note">Available in English, Slovak, and Russian. Sessions via Zoom or Google Meet.</p>
     </div>
@@ -294,20 +299,20 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <a href="#" class="nav-logo">nutri<span>.sk</span></a>
+        <a href="#top" class="nav-logo">nutri<span>.sk</span></a>
         <p data-i18n="footer_brand">Personalized nutrition guidance by Olga Yurieva. Certified nutritionist based in Slovakia, available worldwide.</p>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footer_links_h">Quick Links</h4>
         <a href="#about" data-i18n="nav_about">About</a>
         <a href="#services" data-i18n="nav_services">Services</a>
-        <a href="#book" data-i18n="nav_book">Book a Call</a>
+        <a href="https://cal.eu/nutri.sk/15min" class="cal-booking" target="_blank" rel="noopener" data-i18n="nav_book">Book a Call</a>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footer_connect_h">Connect</h4>
-        <a href="https://wa.me/421XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="mailto:olga@nutri.sk">olga@nutri.sk</a>
-        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/421949587123" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="tel:+421949587123">+421 949 587 123</a>
+        <a href="mailto:info@nutri.sk">info@nutri.sk</a>
       </div>
     </div>
     <div class="footer-bottom">
